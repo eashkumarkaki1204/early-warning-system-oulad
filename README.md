@@ -42,3 +42,5 @@ streamlit run streamlit_dashboard.py
 ## Ethics
 This project received UREC 2 ethical approval from Sheffield Hallam
 University (30 July 2026).
+
+How to Run the Prototype
